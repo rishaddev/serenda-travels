@@ -1,0 +1,22 @@
+{
+  "name": "Serenda Travels",
+  "tagline": "Travel Smooth. Travel Serenda.",
+  "phone": "+94 76 474 3798",
+  "whatsapp": "94764743798",
+  "email": "serendasrilanka@gmail.com",
+  "address": "26, Fathima Place, Matara, Sri Lanka",
+  "origin": "https://example.com",
+  "base_path": "",
+  "languages": {
+    "en": "English"
+  },
+  "social": {},
+  "logo": "",
+  "vehicles": {
+    "Honda Shuttle": 4,
+    "Toyota Prius": 4,
+    "Toyota KDH": 8,
+    "Nissan Van": 8
+  },
+  "google_reviews_url": ""
+}
